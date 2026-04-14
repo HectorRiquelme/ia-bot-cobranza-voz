@@ -5,6 +5,11 @@ administrador cargar una lista de deudores, generar scripts de cobranza
 personalizados por deudor, simular la generacion de audio con un servicio
 TTS mock, y gestionar el resultado de cada llamada desde un panel.
 
+
+## Pantallas
+
+![bot-cobranza-tabla](docs/screenshots/bot-cobranza-tabla.png)
+
 **Autor:** Hector Riquelme (GitHub: [HectorRiquelme](https://github.com/HectorRiquelme))
 
 ## Caracteristicas
