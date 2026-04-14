@@ -1,0 +1,230 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header.top {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 20px 28px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+header.top h1 { margin: 0 0 4px 0; font-size: 24px; }
+header.top p { margin: 0; opacity: 0.85; font-size: 14px; }
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-left: 4px solid #2563eb;
+}
+
+.metric-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #6b7280;
+  letter-spacing: 0.5px;
+}
+
+.metric-card .value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.metric-card.accent-green { border-left-color: #10b981; }
+.metric-card.accent-amber { border-left-color: #f59e0b; }
+.metric-card.accent-red { border-left-color: #ef4444; }
+.metric-card.accent-purple { border-left-color: #8b5cf6; }
+
+.toolbar {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.toolbar input, .toolbar select {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+}
+
+.toolbar label {
+  font-size: 12px;
+  color: #6b7280;
+  margin-right: 4px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button:hover { background: #1d4ed8; }
+button:disabled { background: #9ca3af; cursor: not-allowed; }
+
+button.secondary {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+button.secondary:hover { background: #d1d5db; }
+
+button.success { background: #10b981; }
+button.success:hover { background: #059669; }
+
+button.danger { background: #ef4444; }
+button.danger:hover { background: #dc2626; }
+
+button.warning { background: #f59e0b; }
+button.warning:hover { background: #d97706; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .layout { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #111827;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th, td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background: #f9fafb;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+tr.selected { background: #eff6ff; }
+tr:hover { background: #f3f4f6; cursor: pointer; }
+
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge.pendiente { background: #fef3c7; color: #92400e; }
+.badge.llamado { background: #dbeafe; color: #1e40af; }
+.badge.pagado { background: #d1fae5; color: #065f46; }
+.badge.sin_respuesta { background: #fee2e2; color: #991b1b; }
+.badge.compromiso_pago { background: #ede9fe; color: #5b21b6; }
+
+.mora-alta { color: #dc2626; font-weight: 600; }
+.mora-media { color: #d97706; }
+.mora-baja { color: #059669; }
+
+.detail-panel h3 {
+  margin: 12px 0 6px 0;
+  font-size: 13px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-panel .script-text {
+  background: #f9fafb;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #374151;
+  max-height: 240px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+}
+
+audio { width: 100%; margin-top: 8px; }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 40px 20px;
+  font-size: 14px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #111827;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+  z-index: 1000;
+}
